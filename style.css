@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+* {
+font-family: "Luckiest Guy", cursive;
+margin: 0;
+padding: 0;
+box-sizing: border-box ;
+}
+
+html {
+    font-size: 65.2%;
+}
+
+body {
+    background: #222;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container .card {
+    position: relative;
+    width: 35rem;
+    height: 35rem;
+    box-shadow: .5rem .5rem 1rem rgba(0,0,0,8);
+    border-radius: 50%;
+    background-color: #fff;
+    cursor: pointer;
+    transition: 1s;
+}
+
+.container .card:hover {
+    transform: translateX(50%);
+}
+
+.container .card .card-img img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    transition: 1s;
+    z-index: 1;
+}
+
+.container .card:hover .card-img img {
+    transform: translateX(-100%);
+} 
+
+.container .card .card-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%; /* Добавляем ширину */
+    transform: translate(-50%, -50%); /* Исправляем трансформацию */
+    text-align: center;
+    font-size: 2rem;
+    padding: 0 1rem; 
+}
+
+@media (max-width:450px) {
+.container .card {
+    width: 30rem;
+    height: 30rem;
+}
+
+.container .card:hover {
+    transform:translateY(50%)
+}
+
+.container .card:hover .card-img img{
+    transform: translateY(-100%);
+}
+}
